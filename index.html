@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management System</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <script defer src="./js/app.js"></script>
+</head>
+<body>
+    <header class="header" role="banner">
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+        <h1 class="logo">SchoolMS</h1>
+    </header>
+
+    <nav class="nav" id="nav" aria-label="Main">
+        <ul class="nav-list">
+            <li><a href="#students" class="nav-link">Students</a></li>
+            <li><a href="#parents" class="nav-link">Parents</a></li>
+            <li><a href="#admissions" class="nav-link">Admissions</a></li>
+            <li><a href="#classes" class="nav-link">Classes</a></li>
+            <li><a href="#subjects" class="nav-link">Subjects</a></li>
+            <li><a href="#teachers" class="nav-link">Teachers</a></li>
+            <li><a href="#timetable" class="nav-link">Timetable</a></li>
+            <li><a href="#attendance" class="nav-link">Student Attendance</a></li>
+            <li><a href="#staff-attendance" class="nav-link">Staff Attendance</a></li>
+            <li><a href="#homework" class="nav-link">Homework</a></li>
+            <li><a href="#exams" class="nav-link">Exams</a></li>
+            <li><a href="#results" class="nav-link">Results</a></li>
+            <li><a href="#fees" class="nav-link">Fees</a></li>
+            <li><a href="#scholarships" class="nav-link">Scholarships</a></li>
+            <li><a href="#library" class="nav-link">Library</a></li>
+            <li><a href="#transport" class="nav-link">Transport</a></li>
+        </ul>
+    </nav>
+
+    <main class="main" id="main-content">
+        <!-- Sections will be injected by JavaScript -->
+    </main>
+
+    <dialog id="modal" class="modal">
+        <form method="dialog" class="modal-form">
+            <h2 class="modal-title"></h2>
+            <div class="modal-body"></div>
+            <menu class="modal-actions">
+                <button type="submit" class="btn btn-primary">Save</button>
+                <button type="button" class="btn btn-secondary" id="modal-cancel">Cancel</button>
+            </menu>
+        </form>
+    </dialog>
+</body>
+</html>
